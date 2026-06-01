@@ -1,0 +1,6 @@
+{
+  "name": "Ekatra - Yoga & Wellness",
+  "description": "A premium wellness platform designed to guide corporate and regular clients out of anxiety, stress, and workload tension. Led by professional instructors Isha and Nikita, featuring stretches, mindfulness, and customized stress assessments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
